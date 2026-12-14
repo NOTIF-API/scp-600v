@@ -11,6 +11,8 @@ using Exiled.CustomRoles.API.Features;
 using Exiled.Events.EventArgs.Player;
 using Exiled.Events.EventArgs.Server;
 
+using InventorySystem.Items;
+
 using MEC;
 
 using PlayerRoles;
